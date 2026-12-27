@@ -1,33 +1,40 @@
 <div align="center">
 
-# 🔴 Rajashekhar Channur
-
-### Backend & AI Engineer
+![Rajashekhar Channur — Backend and AI Engineer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=220&section=header&text=Rajashekhar%20Channur&fontSize=42&fontAlignY=38&desc=Backend%20%26%20AI%20Engineer&descAlignY=58&descSize=18)
 
 *I build backends that don't blink under load — and AI that answers before you finish speaking.*
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=DC2626&center=true&vCenter=true&width=640&lines=Java+%2F+Spring+Boot+%C2%B7+Golang+%C2%B7+Kafka;RAG+%2F+LLMs+%C2%B7+Voice+AI+%C2%B7+Microservices;LeetCode+Knight+%C2%B7+1990+%C2%B7+1000%2B+problems)](https://portfolio-website-ochre-nine-61.vercel.app)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&pause=900&color=00F0FF&background=0D0221&center=true&vCenter=true&width=680&lines=%3E+Java+%2F+Spring+Boot+%C2%B7+Golang+%C2%B7+Kafka;%3E+RAG+%2F+LLMs+%C2%B7+Voice+AI+%C2%B7+Microservices;%3E+LeetCode+Knight+%C2%B7+1990+%C2%B7+1000%2B+problems)](https://portfolio-website-ochre-nine-61.vercel.app)
 
-![Java](https://img.shields.io/badge/Java-7F1D1D?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-7F1D1D?style=for-the-badge&logo=springboot&logoColor=white)
-![Golang](https://img.shields.io/badge/Golang-7F1D1D?style=for-the-badge&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-7F1D1D?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-7F1D1D?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-7F1D1D?style=for-the-badge&logo=react&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-7F1D1D?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-7F1D1D?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-7F1D1D?style=for-the-badge&logo=redis&logoColor=white)
-![Kafka](https://img.shields.io/badge/Kafka-7F1D1D?style=for-the-badge&logo=apachekafka&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-7F1D1D?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-7F1D1D?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-991B1B?style=for-the-badge)
-![LLMs](https://img.shields.io/badge/LLMs-991B1B?style=for-the-badge)
+![Java](https://img.shields.io/badge/Java-00F0FF?style=for-the-badge&logo=openjdk&logoColor=black)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-FF2A6D?style=for-the-badge&logo=springboot&logoColor=white)
+![Golang](https://img.shields.io/badge/Golang-F9F002?style=for-the-badge&logo=go&logoColor=black)
+![Python](https://img.shields.io/badge/Python-B537F2?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-00F0FF?style=for-the-badge&logo=typescript&logoColor=black)
+![React](https://img.shields.io/badge/React-FF2A6D?style=for-the-badge&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-F9F002?style=for-the-badge&logo=nextdotjs&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-B537F2?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-00F0FF?style=for-the-badge&logo=redis&logoColor=black)
+![Kafka](https://img.shields.io/badge/Kafka-FF2A6D?style=for-the-badge&logo=apachekafka&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-F9F002?style=for-the-badge&logo=docker&logoColor=black)
+![AWS](https://img.shields.io/badge/AWS-B537F2?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-00F0FF?style=for-the-badge)
+![LLMs](https://img.shields.io/badge/LLMs-FF2A6D?style=for-the-badge)
 
 </div>
 
----
+```console
+$ whoami
+> rajashekhar_channur // backend & ai engineer
+$ ./deploy --scale --no-downtime
+> [OK] kafka streams flowing · services healthy · p99 holding
+$ latency --voice-ai
+> <50ms // answers before you finish speaking
+$ status --job-search
+> IMMEDIATE_JOINER = true // Bengaluru · Pune
+```
 
-## 🚀 About
+## ▓▒░ ⚡ ABOUT_ME ░▒▓
 
 - 🎓 **IIIT Allahabad '25** — B.Tech, Electronics & Communication Engineering
 - ⚙️ **Joveo** — built Kafka-driven microservices for large-scale, event-driven hiring workflows
@@ -36,7 +43,7 @@
 - 📍 Based in Dharwad, Karnataka · **Immediate joiner** for Bengaluru / Pune
 - 🔭 Currently exploring agentic AI, retrieval systems and high-throughput backend design
 
-## ⭐ Featured Projects
+## ▓▒░ 🚀 FEATURED_PROJECTS ░▒▓
 
 | Project | What it does | Stack |
 | --- | --- | --- |
@@ -44,7 +51,7 @@
 | 🚕 [**Ride-App**](https://github.com/noobyXerrror/Ride-App) | Ride-hailing backend with real-time matching and trip lifecycle handling | Golang · PostgreSQL · Redis |
 | 🏆 [**ClashIQ**](https://github.com/ClashIQ/ClashIQ-full) | Competitive-exam platform with AI-powered practice and analytics | Java · Spring Boot · React · RAG |
 
-## 🛠️ Stack
+## ▓▒░ 🛠️ TECH_STACK ░▒▓
 
 | Area | Tools |
 | --- | --- |
@@ -55,21 +62,19 @@
 | **Data** | PostgreSQL · Redis · MySQL |
 | **DevOps & Cloud** | Docker · AWS · GitHub Actions · Linux |
 
-## 🤝 Connect
+## ▓▒░ 🤝 CONNECT ░▒▓
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-7F1D1D?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-website-ochre-nine-61.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-7F1D1D?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rajashekhar-channur-18a809283/)
-[![LeetCode](https://img.shields.io/badge/LeetCode_Knight_1990-7F1D1D?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/innocentsinner08/)
-[![Email](https://img.shields.io/badge/Email-7F1D1D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rajshekhar72025@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-00F0FF?style=for-the-badge&logo=vercel&logoColor=black)](https://portfolio-website-ochre-nine-61.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-FF2A6D?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rajashekhar-channur-18a809283/)
+[![LeetCode](https://img.shields.io/badge/LeetCode_Knight_1990-F9F002?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/innocentsinner08/)
+[![Email](https://img.shields.io/badge/Email-B537F2?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rajshekhar72025@gmail.com)
 
-</div>
+`> open_to_work --backend --ai --immediate` ⚡
 
----
+*Open to Backend & AI Engineer roles — let's build something that scales.*
 
-<div align="center">
-
-*Open to Backend & AI Engineer roles — let's build something that scales.* 🔴
+![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=120&section=footer)
 
 </div>
