@@ -1,6 +1,6 @@
 <div align="center">
 
-![Rajashekhar Channur — Backend and AI Engineer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=220&section=header&text=Rajashekhar%20Channur&fontSize=42&fontAlignY=38&desc=Backend%20%26%20AI%20Engineer&descAlignY=58&descSize=18)
+![Rajashekhar Channur — Backend and AI Engineer](https://capsule-render.vercel.app/api?type=waving&color=0:00F0FF,50:7B2FFF,100:FF2A6D&height=220&section=header&text=Rajashekhar%20Channur&fontSize=42&fontColor=0D0221&fontAlignY=38&desc=Backend%20%2B%20AI%20Engineer&descAlignY=58&descSize=18)
 
 *I build backends that don't blink under load — and AI that answers before you finish speaking.*
 
@@ -75,6 +75,6 @@ $ status --job-search
 
 *Open to Backend & AI Engineer roles — let's build something that scales.*
 
-![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=120&section=footer)
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:FF2A6D,50:7B2FFF,100:00F0FF&height=120&section=footer)
 
 </div>
